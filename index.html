@@ -190,9 +190,9 @@
         </div>
 
         <div id="page2" class="page">
-            <h1>🔒 รหัสลับระหว่างเรา</h1>
+            <h1>🔒 รหัสวันคบ...เรา</h1>
             <p>พิมพ์วันที่สำคัญของเราลงไปหน่อยสิ<br>(รูปแบบ: วว/ด/ปปปป)</p>
-            <input type="text" id="passInput" placeholder="เช่น 14/2/2567" autocomplete="off">
+            <input type="text" id="passInput" placeholder="เช่น 14/02/2567" autocomplete="off">
             <br>
             <button onclick="checkPass()">ปลดล็อกหัวใจ</button>
             <p id="errorMsg" style="color:#ff4757; display:none; margin-top:15px; font-weight:bold;">รหัสผิดนะ! ลองนึกดูดีๆ อีกทีสิ 🤔</p>
@@ -201,7 +201,7 @@
         <div id="page3" class="page">
             <h1>💖 วันนี้คือวันอะไรเอ่ย?</h1>
             <p style="margin-bottom: 25px;">ตอบให้ถูกนะ ไม่งั้นไม่ได้ไปต่อน้า~</p>
-            <button class="choice-btn" onclick="checkAnswer(1)">1. วันเกิดเค้าเอง 🎂</button>
+            <button class="choice-btn" onclick="checkAnswer(1)">1. วันเกิดเธอเอง 🎂</button>
             <button class="choice-btn" onclick="checkAnswer(2)">2. วันครบรอบของเรา 💑</button>
             <button class="choice-btn" onclick="checkAnswer(3)">3. วันวาเลนไทน์ 🌹</button>
         </div>
@@ -240,7 +240,7 @@
     <script>
        // --- 1. ตั้งเวลา ---
         // ตั้งเป้าหมายเป็น 14 ก.พ. 2026 (พ.ศ. 2569) เวลา 00:00:00
-        const countToDate = new Date("Feb 14, 2026 00:00:00").getTime();
+        const countToDate = new Date("Feb 11, 2026 00:00:00").getTime();
 
         // --- 2. Logic นับถอยหลัง (ส่วนนี้เหมือนเดิม) ---
         let timer = setInterval(function() {
@@ -288,7 +288,7 @@
         function checkPass() {
             const input = document.getElementById('passInput');
             // รหัสผ่าน: 21/7/2567
-            if(input.value.trim() === '21/7/2567') {
+            if(input.value.trim() === '21/07/2567') {
                 goToPage('page3');
             } else {
                 input.classList.add('shake');
@@ -389,3 +389,4 @@
     </script>
 </body>
 </html>
+
